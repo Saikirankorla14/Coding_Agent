@@ -1,4 +1,5 @@
 # 🤖 Coding Agent — Built from Scratch
+<img width="1915" height="903" alt="image" src="https://github.com/user-attachments/assets/dd742aa3-f0fa-447a-a781-31560f370258" />
 
 A **custom AI coding agent** built from first principles — your own agent loop, planner, memory, and tool system. Groq powers the LLM calls (LLaMA 3.3 70B), but all agent logic is yours.
 
